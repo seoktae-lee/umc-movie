@@ -1,0 +1,2212 @@
+{
+  "scenario": {
+    "name": "UMC 3주차 base 800 RPS",
+    "target": {
+      "url": "http://umc-movie-week1-1589656575.ap-southeast-2.elb.amazonaws.com/movie-records",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json",
+        "Authorization": "Bearer [REDACTED]"
+      },
+      "body": "{\"movieId\":{{counter}},\"score\":5,\"comment\":\"week3 lab\",\"addToFavorites\":true}",
+      "timeoutMs": 5000
+    },
+    "success": {
+      "statusCodes": [
+        201
+      ]
+    },
+    "load": {
+      "rps": 800,
+      "durationSec": 40
+    },
+    "analysis": {
+      "slowThresholdMs": 1000,
+      "baselineSec": 8,
+      "minConsecutiveFailures": 3
+    }
+  },
+  "summary": {
+    "runId": "0f18e6e3-5b89-400c-9ece-be4d11d1f359",
+    "status": "finished",
+    "startedAt": 1795923529197,
+    "finishedAt": 1795923574162,
+    "scenarioName": "UMC 3주차 base 800 RPS",
+    "totals": {
+      "sent": 19503,
+      "success": 796,
+      "failure": 18707,
+      "byType": {
+        "network": 3062,
+        "timeout": 15645,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 795,
+      "dropped": 12496
+    },
+    "percentiles": {
+      "p50": 3493,
+      "p95": 4858,
+      "p99": 4980,
+      "max": 5008,
+      "count": 796
+    },
+    "baseline": {
+      "complete": true,
+      "sampleCount": 6015,
+      "failureRate": 0.8678304239401496,
+      "clientFailureRate": 0,
+      "p95": 4858
+    },
+    "outages": [
+      {
+        "startTs": 1795923529373,
+        "endTs": 1795923529379,
+        "durationMs": 6,
+        "failureCount": 3,
+        "byType": {
+          "network": 0,
+          "timeout": 3,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923529901,
+        "endTs": 1795923529906,
+        "durationMs": 5,
+        "failureCount": 3,
+        "byType": {
+          "network": 0,
+          "timeout": 3,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923529956,
+        "endTs": 1795923529961,
+        "durationMs": 5,
+        "failureCount": 3,
+        "byType": {
+          "network": 0,
+          "timeout": 3,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530004,
+        "endTs": 1795923530009,
+        "durationMs": 5,
+        "failureCount": 4,
+        "byType": {
+          "network": 0,
+          "timeout": 4,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530038,
+        "endTs": 1795923530042,
+        "durationMs": 4,
+        "failureCount": 3,
+        "byType": {
+          "network": 0,
+          "timeout": 3,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530042,
+        "endTs": 1795923530047,
+        "durationMs": 5,
+        "failureCount": 3,
+        "byType": {
+          "network": 0,
+          "timeout": 3,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530080,
+        "endTs": 1795923530091,
+        "durationMs": 11,
+        "failureCount": 9,
+        "byType": {
+          "network": 0,
+          "timeout": 9,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530099,
+        "endTs": 1795923530104,
+        "durationMs": 5,
+        "failureCount": 3,
+        "byType": {
+          "network": 0,
+          "timeout": 3,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530250,
+        "endTs": 1795923530255,
+        "durationMs": 5,
+        "failureCount": 4,
+        "byType": {
+          "network": 0,
+          "timeout": 4,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530255,
+        "endTs": 1795923530271,
+        "durationMs": 16,
+        "failureCount": 11,
+        "byType": {
+          "network": 0,
+          "timeout": 11,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530271,
+        "endTs": 1795923530276,
+        "durationMs": 5,
+        "failureCount": 4,
+        "byType": {
+          "network": 0,
+          "timeout": 4,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530282,
+        "endTs": 1795923530289,
+        "durationMs": 7,
+        "failureCount": 4,
+        "byType": {
+          "network": 0,
+          "timeout": 4,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530295,
+        "endTs": 1795923530304,
+        "durationMs": 9,
+        "failureCount": 5,
+        "byType": {
+          "network": 0,
+          "timeout": 5,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530304,
+        "endTs": 1795923530313,
+        "durationMs": 9,
+        "failureCount": 8,
+        "byType": {
+          "network": 0,
+          "timeout": 8,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530315,
+        "endTs": 1795923530322,
+        "durationMs": 7,
+        "failureCount": 4,
+        "byType": {
+          "network": 0,
+          "timeout": 4,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530329,
+        "endTs": 1795923530336,
+        "durationMs": 7,
+        "failureCount": 6,
+        "byType": {
+          "network": 0,
+          "timeout": 6,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530336,
+        "endTs": 1795923530342,
+        "durationMs": 6,
+        "failureCount": 3,
+        "byType": {
+          "network": 0,
+          "timeout": 3,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530344,
+        "endTs": 1795923530350,
+        "durationMs": 6,
+        "failureCount": 4,
+        "byType": {
+          "network": 0,
+          "timeout": 4,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530350,
+        "endTs": 1795923530363,
+        "durationMs": 13,
+        "failureCount": 9,
+        "byType": {
+          "network": 0,
+          "timeout": 9,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530363,
+        "endTs": 1795923530370,
+        "durationMs": 7,
+        "failureCount": 4,
+        "byType": {
+          "network": 0,
+          "timeout": 4,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530370,
+        "endTs": 1795923530375,
+        "durationMs": 5,
+        "failureCount": 4,
+        "byType": {
+          "network": 0,
+          "timeout": 4,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530405,
+        "endTs": 1795923530411,
+        "durationMs": 6,
+        "failureCount": 5,
+        "byType": {
+          "network": 0,
+          "timeout": 5,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530411,
+        "endTs": 1795923530418,
+        "durationMs": 7,
+        "failureCount": 3,
+        "byType": {
+          "network": 0,
+          "timeout": 3,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530418,
+        "endTs": 1795923530445,
+        "durationMs": 27,
+        "failureCount": 5,
+        "byType": {
+          "network": 0,
+          "timeout": 5,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530445,
+        "endTs": 1795923530461,
+        "durationMs": 16,
+        "failureCount": 12,
+        "byType": {
+          "network": 0,
+          "timeout": 12,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530461,
+        "endTs": 1795923530466,
+        "durationMs": 5,
+        "failureCount": 3,
+        "byType": {
+          "network": 0,
+          "timeout": 3,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530466,
+        "endTs": 1795923530471,
+        "durationMs": 5,
+        "failureCount": 4,
+        "byType": {
+          "network": 0,
+          "timeout": 4,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530473,
+        "endTs": 1795923530482,
+        "durationMs": 9,
+        "failureCount": 6,
+        "byType": {
+          "network": 0,
+          "timeout": 6,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530489,
+        "endTs": 1795923530498,
+        "durationMs": 9,
+        "failureCount": 5,
+        "byType": {
+          "network": 0,
+          "timeout": 5,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530498,
+        "endTs": 1795923530503,
+        "durationMs": 5,
+        "failureCount": 4,
+        "byType": {
+          "network": 0,
+          "timeout": 4,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530514,
+        "endTs": 1795923530518,
+        "durationMs": 4,
+        "failureCount": 3,
+        "byType": {
+          "network": 0,
+          "timeout": 3,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530519,
+        "endTs": 1795923530525,
+        "durationMs": 6,
+        "failureCount": 4,
+        "byType": {
+          "network": 0,
+          "timeout": 4,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530532,
+        "endTs": 1795923530540,
+        "durationMs": 8,
+        "failureCount": 6,
+        "byType": {
+          "network": 0,
+          "timeout": 6,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530544,
+        "endTs": 1795923530549,
+        "durationMs": 5,
+        "failureCount": 3,
+        "byType": {
+          "network": 0,
+          "timeout": 3,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530601,
+        "endTs": 1795923530607,
+        "durationMs": 6,
+        "failureCount": 3,
+        "byType": {
+          "network": 0,
+          "timeout": 3,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530610,
+        "endTs": 1795923530618,
+        "durationMs": 8,
+        "failureCount": 4,
+        "byType": {
+          "network": 0,
+          "timeout": 4,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530618,
+        "endTs": 1795923530624,
+        "durationMs": 6,
+        "failureCount": 4,
+        "byType": {
+          "network": 0,
+          "timeout": 4,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530624,
+        "endTs": 1795923530629,
+        "durationMs": 5,
+        "failureCount": 3,
+        "byType": {
+          "network": 0,
+          "timeout": 3,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530629,
+        "endTs": 1795923530636,
+        "durationMs": 7,
+        "failureCount": 5,
+        "byType": {
+          "network": 0,
+          "timeout": 5,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530639,
+        "endTs": 1795923530644,
+        "durationMs": 5,
+        "failureCount": 3,
+        "byType": {
+          "network": 0,
+          "timeout": 3,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530671,
+        "endTs": 1795923530681,
+        "durationMs": 10,
+        "failureCount": 8,
+        "byType": {
+          "network": 0,
+          "timeout": 8,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530681,
+        "endTs": 1795923530688,
+        "durationMs": 7,
+        "failureCount": 4,
+        "byType": {
+          "network": 0,
+          "timeout": 4,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530696,
+        "endTs": 1795923530704,
+        "durationMs": 8,
+        "failureCount": 5,
+        "byType": {
+          "network": 0,
+          "timeout": 5,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530711,
+        "endTs": 1795923530724,
+        "durationMs": 13,
+        "failureCount": 9,
+        "byType": {
+          "network": 0,
+          "timeout": 9,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530724,
+        "endTs": 1795923530731,
+        "durationMs": 7,
+        "failureCount": 4,
+        "byType": {
+          "network": 0,
+          "timeout": 4,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530731,
+        "endTs": 1795923530742,
+        "durationMs": 11,
+        "failureCount": 6,
+        "byType": {
+          "network": 0,
+          "timeout": 6,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530742,
+        "endTs": 1795923530746,
+        "durationMs": 4,
+        "failureCount": 3,
+        "byType": {
+          "network": 0,
+          "timeout": 3,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530746,
+        "endTs": 1795923530778,
+        "durationMs": 32,
+        "failureCount": 23,
+        "byType": {
+          "network": 0,
+          "timeout": 23,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530780,
+        "endTs": 1795923530786,
+        "durationMs": 6,
+        "failureCount": 4,
+        "byType": {
+          "network": 0,
+          "timeout": 4,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530786,
+        "endTs": 1795923530794,
+        "durationMs": 8,
+        "failureCount": 6,
+        "byType": {
+          "network": 0,
+          "timeout": 6,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530794,
+        "endTs": 1795923530798,
+        "durationMs": 4,
+        "failureCount": 3,
+        "byType": {
+          "network": 0,
+          "timeout": 3,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530798,
+        "endTs": 1795923530811,
+        "durationMs": 13,
+        "failureCount": 6,
+        "byType": {
+          "network": 0,
+          "timeout": 6,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530811,
+        "endTs": 1795923530817,
+        "durationMs": 6,
+        "failureCount": 3,
+        "byType": {
+          "network": 0,
+          "timeout": 3,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530817,
+        "endTs": 1795923530823,
+        "durationMs": 6,
+        "failureCount": 5,
+        "byType": {
+          "network": 0,
+          "timeout": 5,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530828,
+        "endTs": 1795923530849,
+        "durationMs": 21,
+        "failureCount": 17,
+        "byType": {
+          "network": 0,
+          "timeout": 17,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530854,
+        "endTs": 1795923530874,
+        "durationMs": 20,
+        "failureCount": 16,
+        "byType": {
+          "network": 0,
+          "timeout": 16,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530874,
+        "endTs": 1795923530884,
+        "durationMs": 10,
+        "failureCount": 7,
+        "byType": {
+          "network": 0,
+          "timeout": 7,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530884,
+        "endTs": 1795923530915,
+        "durationMs": 31,
+        "failureCount": 24,
+        "byType": {
+          "network": 0,
+          "timeout": 24,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530915,
+        "endTs": 1795923530928,
+        "durationMs": 13,
+        "failureCount": 9,
+        "byType": {
+          "network": 0,
+          "timeout": 9,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530931,
+        "endTs": 1795923530958,
+        "durationMs": 27,
+        "failureCount": 20,
+        "byType": {
+          "network": 0,
+          "timeout": 20,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530958,
+        "endTs": 1795923530982,
+        "durationMs": 24,
+        "failureCount": 18,
+        "byType": {
+          "network": 0,
+          "timeout": 18,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530982,
+        "endTs": 1795923530995,
+        "durationMs": 13,
+        "failureCount": 10,
+        "byType": {
+          "network": 0,
+          "timeout": 10,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923530995,
+        "endTs": 1795923531037,
+        "durationMs": 42,
+        "failureCount": 32,
+        "byType": {
+          "network": 0,
+          "timeout": 32,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531037,
+        "endTs": 1795923531049,
+        "durationMs": 12,
+        "failureCount": 9,
+        "byType": {
+          "network": 0,
+          "timeout": 9,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531049,
+        "endTs": 1795923531083,
+        "durationMs": 34,
+        "failureCount": 26,
+        "byType": {
+          "network": 0,
+          "timeout": 26,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531083,
+        "endTs": 1795923531103,
+        "durationMs": 20,
+        "failureCount": 14,
+        "byType": {
+          "network": 0,
+          "timeout": 14,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531103,
+        "endTs": 1795923531130,
+        "durationMs": 27,
+        "failureCount": 21,
+        "byType": {
+          "network": 1,
+          "timeout": 20,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531130,
+        "endTs": 1795923531296,
+        "durationMs": 166,
+        "failureCount": 127,
+        "byType": {
+          "network": 0,
+          "timeout": 127,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531296,
+        "endTs": 1795923531308,
+        "durationMs": 12,
+        "failureCount": 9,
+        "byType": {
+          "network": 0,
+          "timeout": 9,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531308,
+        "endTs": 1795923531320,
+        "durationMs": 12,
+        "failureCount": 8,
+        "byType": {
+          "network": 0,
+          "timeout": 8,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531321,
+        "endTs": 1795923531365,
+        "durationMs": 44,
+        "failureCount": 35,
+        "byType": {
+          "network": 0,
+          "timeout": 35,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531365,
+        "endTs": 1795923531379,
+        "durationMs": 14,
+        "failureCount": 5,
+        "byType": {
+          "network": 0,
+          "timeout": 5,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531385,
+        "endTs": 1795923531401,
+        "durationMs": 16,
+        "failureCount": 13,
+        "byType": {
+          "network": 0,
+          "timeout": 13,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531401,
+        "endTs": 1795923531409,
+        "durationMs": 8,
+        "failureCount": 5,
+        "byType": {
+          "network": 0,
+          "timeout": 5,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531409,
+        "endTs": 1795923531425,
+        "durationMs": 16,
+        "failureCount": 11,
+        "byType": {
+          "network": 0,
+          "timeout": 11,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531428,
+        "endTs": 1795923531446,
+        "durationMs": 18,
+        "failureCount": 14,
+        "byType": {
+          "network": 0,
+          "timeout": 14,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531446,
+        "endTs": 1795923531466,
+        "durationMs": 20,
+        "failureCount": 15,
+        "byType": {
+          "network": 0,
+          "timeout": 15,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531466,
+        "endTs": 1795923531496,
+        "durationMs": 30,
+        "failureCount": 23,
+        "byType": {
+          "network": 0,
+          "timeout": 23,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531496,
+        "endTs": 1795923531518,
+        "durationMs": 22,
+        "failureCount": 16,
+        "byType": {
+          "network": 0,
+          "timeout": 16,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531518,
+        "endTs": 1795923531534,
+        "durationMs": 16,
+        "failureCount": 12,
+        "byType": {
+          "network": 0,
+          "timeout": 12,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531534,
+        "endTs": 1795923531540,
+        "durationMs": 6,
+        "failureCount": 3,
+        "byType": {
+          "network": 0,
+          "timeout": 3,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531540,
+        "endTs": 1795923531598,
+        "durationMs": 58,
+        "failureCount": 46,
+        "byType": {
+          "network": 0,
+          "timeout": 46,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531598,
+        "endTs": 1795923531606,
+        "durationMs": 8,
+        "failureCount": 6,
+        "byType": {
+          "network": 0,
+          "timeout": 6,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531606,
+        "endTs": 1795923531613,
+        "durationMs": 7,
+        "failureCount": 4,
+        "byType": {
+          "network": 0,
+          "timeout": 4,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531614,
+        "endTs": 1795923531622,
+        "durationMs": 8,
+        "failureCount": 5,
+        "byType": {
+          "network": 0,
+          "timeout": 5,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531624,
+        "endTs": 1795923531667,
+        "durationMs": 43,
+        "failureCount": 23,
+        "byType": {
+          "network": 0,
+          "timeout": 23,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531667,
+        "endTs": 1795923531674,
+        "durationMs": 7,
+        "failureCount": 6,
+        "byType": {
+          "network": 0,
+          "timeout": 6,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531674,
+        "endTs": 1795923531716,
+        "durationMs": 42,
+        "failureCount": 33,
+        "byType": {
+          "network": 0,
+          "timeout": 33,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531716,
+        "endTs": 1795923531729,
+        "durationMs": 13,
+        "failureCount": 8,
+        "byType": {
+          "network": 0,
+          "timeout": 8,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531729,
+        "endTs": 1795923531758,
+        "durationMs": 29,
+        "failureCount": 21,
+        "byType": {
+          "network": 0,
+          "timeout": 21,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531758,
+        "endTs": 1795923531810,
+        "durationMs": 52,
+        "failureCount": 40,
+        "byType": {
+          "network": 0,
+          "timeout": 40,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531810,
+        "endTs": 1795923531828,
+        "durationMs": 18,
+        "failureCount": 14,
+        "byType": {
+          "network": 0,
+          "timeout": 14,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531828,
+        "endTs": 1795923531889,
+        "durationMs": 61,
+        "failureCount": 47,
+        "byType": {
+          "network": 0,
+          "timeout": 47,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923531889,
+        "endTs": 1795923532002,
+        "durationMs": 113,
+        "failureCount": 90,
+        "byType": {
+          "network": 0,
+          "timeout": 90,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923532002,
+        "endTs": 1795923532450,
+        "durationMs": 448,
+        "failureCount": 348,
+        "byType": {
+          "network": 0,
+          "timeout": 348,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923532450,
+        "endTs": 1795923532489,
+        "durationMs": 39,
+        "failureCount": 27,
+        "byType": {
+          "network": 0,
+          "timeout": 27,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923532489,
+        "endTs": 1795923532696,
+        "durationMs": 207,
+        "failureCount": 156,
+        "byType": {
+          "network": 0,
+          "timeout": 156,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923532696,
+        "endTs": 1795923532808,
+        "durationMs": 112,
+        "failureCount": 88,
+        "byType": {
+          "network": 0,
+          "timeout": 88,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923532808,
+        "endTs": 1795923533014,
+        "durationMs": 206,
+        "failureCount": 163,
+        "byType": {
+          "network": 0,
+          "timeout": 163,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923533014,
+        "endTs": 1795923533395,
+        "durationMs": 381,
+        "failureCount": 285,
+        "byType": {
+          "network": 0,
+          "timeout": 285,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923533395,
+        "endTs": 1795923533466,
+        "durationMs": 71,
+        "failureCount": 51,
+        "byType": {
+          "network": 0,
+          "timeout": 51,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923533466,
+        "endTs": 1795923533518,
+        "durationMs": 52,
+        "failureCount": 40,
+        "byType": {
+          "network": 0,
+          "timeout": 40,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923533520,
+        "endTs": 1795923533558,
+        "durationMs": 38,
+        "failureCount": 27,
+        "byType": {
+          "network": 0,
+          "timeout": 27,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923533558,
+        "endTs": 1795923533981,
+        "durationMs": 423,
+        "failureCount": 331,
+        "byType": {
+          "network": 0,
+          "timeout": 331,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923533981,
+        "endTs": 1795923534041,
+        "durationMs": 60,
+        "failureCount": 38,
+        "byType": {
+          "network": 0,
+          "timeout": 38,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923534041,
+        "endTs": 1795923534190,
+        "durationMs": 149,
+        "failureCount": 119,
+        "byType": {
+          "network": 0,
+          "timeout": 119,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923534190,
+        "endTs": 1795923534230,
+        "durationMs": 40,
+        "failureCount": 27,
+        "byType": {
+          "network": 0,
+          "timeout": 27,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923534230,
+        "endTs": 1795923534932,
+        "durationMs": 702,
+        "failureCount": 509,
+        "byType": {
+          "network": 0,
+          "timeout": 509,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923534932,
+        "endTs": 1795923534964,
+        "durationMs": 32,
+        "failureCount": 26,
+        "byType": {
+          "network": 0,
+          "timeout": 26,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923534964,
+        "endTs": 1795923553021,
+        "durationMs": 18057,
+        "failureCount": 10695,
+        "byType": {
+          "network": 45,
+          "timeout": 10650,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": false
+      },
+      {
+        "startTs": 1795923553021,
+        "endTs": null,
+        "durationMs": 16177,
+        "failureCount": 4426,
+        "byType": {
+          "network": 3016,
+          "timeout": 1410,
+          "server": 0,
+          "client": 0
+        },
+        "ongoing": true
+      }
+    ],
+    "downtimeMs": 38779,
+    "warnings": [
+      "dropped",
+      "baseline-unstable"
+    ]
+  },
+  "buckets": [
+    {
+      "tsSec": 1795923529,
+      "sent": 609,
+      "success": 497,
+      "failure": 112,
+      "byType": {
+        "network": 0,
+        "timeout": 112,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 497,
+      "p50": 3066,
+      "p95": 4735,
+      "p99": 4952,
+      "maxMs": 4994
+    },
+    {
+      "tsSec": 1795923530,
+      "sent": 740,
+      "success": 244,
+      "failure": 496,
+      "byType": {
+        "network": 0,
+        "timeout": 496,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 244,
+      "p50": 4011,
+      "p95": 4898,
+      "p99": 4982,
+      "maxMs": 4996
+    },
+    {
+      "tsSec": 1795923531,
+      "sent": 777,
+      "success": 37,
+      "failure": 740,
+      "byType": {
+        "network": 1,
+        "timeout": 739,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 37,
+      "p50": 4231,
+      "p95": 4948,
+      "p99": 4980,
+      "maxMs": 4980
+    },
+    {
+      "tsSec": 1795923532,
+      "sent": 778,
+      "success": 5,
+      "failure": 773,
+      "byType": {
+        "network": 0,
+        "timeout": 773,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 5,
+      "p50": 2969,
+      "p95": 4465,
+      "p99": 4465,
+      "maxMs": 4465
+    },
+    {
+      "tsSec": 1795923533,
+      "sent": 766,
+      "success": 7,
+      "failure": 759,
+      "byType": {
+        "network": 0,
+        "timeout": 759,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 6,
+      "p50": 3039,
+      "p95": 5008,
+      "p99": 5008,
+      "maxMs": 5008
+    },
+    {
+      "tsSec": 1795923534,
+      "sent": 736,
+      "success": 5,
+      "failure": 731,
+      "byType": {
+        "network": 0,
+        "timeout": 731,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 5,
+      "p50": 1249,
+      "p95": 2791,
+      "p99": 2791,
+      "maxMs": 2791
+    },
+    {
+      "tsSec": 1795923535,
+      "sent": 756,
+      "success": 0,
+      "failure": 756,
+      "byType": {
+        "network": 0,
+        "timeout": 756,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923536,
+      "sent": 711,
+      "success": 0,
+      "failure": 711,
+      "byType": {
+        "network": 0,
+        "timeout": 711,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923537,
+      "sent": 656,
+      "success": 0,
+      "failure": 656,
+      "byType": {
+        "network": 0,
+        "timeout": 656,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923538,
+      "sent": 687,
+      "success": 0,
+      "failure": 687,
+      "byType": {
+        "network": 0,
+        "timeout": 687,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923539,
+      "sent": 671,
+      "success": 0,
+      "failure": 671,
+      "byType": {
+        "network": 0,
+        "timeout": 671,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923540,
+      "sent": 669,
+      "success": 0,
+      "failure": 669,
+      "byType": {
+        "network": 0,
+        "timeout": 669,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923541,
+      "sent": 638,
+      "success": 0,
+      "failure": 638,
+      "byType": {
+        "network": 1,
+        "timeout": 637,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923542,
+      "sent": 663,
+      "success": 0,
+      "failure": 663,
+      "byType": {
+        "network": 2,
+        "timeout": 661,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923543,
+      "sent": 673,
+      "success": 0,
+      "failure": 673,
+      "byType": {
+        "network": 0,
+        "timeout": 673,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923544,
+      "sent": 654,
+      "success": 0,
+      "failure": 654,
+      "byType": {
+        "network": 3,
+        "timeout": 651,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923545,
+      "sent": 645,
+      "success": 0,
+      "failure": 645,
+      "byType": {
+        "network": 0,
+        "timeout": 645,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923546,
+      "sent": 595,
+      "success": 0,
+      "failure": 595,
+      "byType": {
+        "network": 4,
+        "timeout": 591,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923547,
+      "sent": 523,
+      "success": 0,
+      "failure": 523,
+      "byType": {
+        "network": 7,
+        "timeout": 516,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923548,
+      "sent": 604,
+      "success": 0,
+      "failure": 604,
+      "byType": {
+        "network": 7,
+        "timeout": 597,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923549,
+      "sent": 593,
+      "success": 0,
+      "failure": 593,
+      "byType": {
+        "network": 1,
+        "timeout": 592,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923550,
+      "sent": 540,
+      "success": 0,
+      "failure": 540,
+      "byType": {
+        "network": 9,
+        "timeout": 531,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923551,
+      "sent": 364,
+      "success": 0,
+      "failure": 364,
+      "byType": {
+        "network": 10,
+        "timeout": 354,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923552,
+      "sent": 15,
+      "success": 0,
+      "failure": 15,
+      "byType": {
+        "network": 0,
+        "timeout": 15,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923553,
+      "sent": 36,
+      "success": 1,
+      "failure": 35,
+      "byType": {
+        "network": 4,
+        "timeout": 31,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 1,
+      "p50": 2424,
+      "p95": 2424,
+      "p99": 2424,
+      "maxMs": 2424
+    },
+    {
+      "tsSec": 1795923554,
+      "sent": 4,
+      "success": 0,
+      "failure": 4,
+      "byType": {
+        "network": 0,
+        "timeout": 4,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923555,
+      "sent": 30,
+      "success": 0,
+      "failure": 30,
+      "byType": {
+        "network": 1,
+        "timeout": 29,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923556,
+      "sent": 2,
+      "success": 0,
+      "failure": 2,
+      "byType": {
+        "network": 0,
+        "timeout": 2,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923557,
+      "sent": 2,
+      "success": 0,
+      "failure": 2,
+      "byType": {
+        "network": 0,
+        "timeout": 2,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923558,
+      "sent": 290,
+      "success": 0,
+      "failure": 290,
+      "byType": {
+        "network": 168,
+        "timeout": 122,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923559,
+      "sent": 424,
+      "success": 0,
+      "failure": 424,
+      "byType": {
+        "network": 350,
+        "timeout": 74,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923560,
+      "sent": 398,
+      "success": 0,
+      "failure": 398,
+      "byType": {
+        "network": 360,
+        "timeout": 38,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923561,
+      "sent": 372,
+      "success": 0,
+      "failure": 372,
+      "byType": {
+        "network": 345,
+        "timeout": 27,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923562,
+      "sent": 394,
+      "success": 0,
+      "failure": 394,
+      "byType": {
+        "network": 376,
+        "timeout": 18,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923563,
+      "sent": 193,
+      "success": 0,
+      "failure": 193,
+      "byType": {
+        "network": 191,
+        "timeout": 2,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923564,
+      "sent": 270,
+      "success": 0,
+      "failure": 270,
+      "byType": {
+        "network": 264,
+        "timeout": 6,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923565,
+      "sent": 347,
+      "success": 0,
+      "failure": 347,
+      "byType": {
+        "network": 337,
+        "timeout": 10,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923566,
+      "sent": 663,
+      "success": 0,
+      "failure": 663,
+      "byType": {
+        "network": 148,
+        "timeout": 515,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923567,
+      "sent": 604,
+      "success": 0,
+      "failure": 604,
+      "byType": {
+        "network": 106,
+        "timeout": 498,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923568,
+      "sent": 342,
+      "success": 0,
+      "failure": 342,
+      "byType": {
+        "network": 299,
+        "timeout": 43,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    },
+    {
+      "tsSec": 1795923569,
+      "sent": 69,
+      "success": 0,
+      "failure": 69,
+      "byType": {
+        "network": 68,
+        "timeout": 1,
+        "server": 0,
+        "client": 0
+      },
+      "slow": 0,
+      "p50": null,
+      "p95": null,
+      "p99": null,
+      "maxMs": null
+    }
+  ]
+}

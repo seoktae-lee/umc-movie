@@ -9,11 +9,19 @@ spring:
     username: ${DB_USER:root}
     # 비밀번호는 환경 변수 DB_PASSWORD로 받는다. (로컬 MySQL root에 비밀번호가 없으면 비워 둔다)
     password: ${DB_PASSWORD:}
+    # Infra 3주차: 서버당 DB 커넥션 풀. 기본 10에서 측정 후 20으로 늘린다. (서버 수 × 풀 < RDS max_connections)
+    hikari:
+      maximum-pool-size: ${DB_POOL_SIZE:10}
+      # 풀이 말랐을 때 기본 30초를 기다리면 클라이언트(5초)는 이미 포기한 뒤다. 5초 안에 못 얻으면 실패시킨다.
+      connection-timeout: ${DB_CONNECTION_TIMEOUT_MS:5000}
   jpa:
     # 테이블은 SQL로 직접 만들었으므로 Hibernate는 엔티티와 테이블이 맞는지 검사만 한다.
     hibernate:
       ddl-auto: validate
     open-in-view: false
+    properties:
+      # 5초보다 느린 쿼리는 컨테이너 로그에 남긴다. (워크북의 maxQueryExecutionTime과 같은 역할)
+      hibernate.log_slow_query: ${DB_SLOW_QUERY_MS:5000}
 
 server:
   error:
@@ -22,6 +30,9 @@ server:
     include-message: always
 
 app:
+  movie-record:
+    # true: 회원 조회·중복 확인을 생략하고 FK·UNIQUE 제약에 맡긴다. (Infra 3주차 3.2) false: 개선 전 경로
+    lean-write: ${MOVIE_RECORD_LEAN_WRITE:true}
   cors:
     # 프론트 개발 서버 주소. (mock-frontend, MovieLog Flutter 웹 모두 5173으로 띄운다)
     # 여러 개면 쉼표로 잇는다. "*"로 바꾸면 모든 출처를 허용한다. (docs의 비교 참고)

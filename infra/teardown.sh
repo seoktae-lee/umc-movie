@@ -24,7 +24,8 @@ step "ALB·대상 그룹 삭제"
 ALB=$(aws elbv2 describe-load-balancers --names "$NAME" --query 'LoadBalancers[0].LoadBalancerArn' --output text 2>/dev/null)
 [[ -n "$ALB" && "$ALB" != None ]] && aws elbv2 delete-load-balancer --load-balancer-arn "$ALB" && aws elbv2 wait load-balancers-deleted --load-balancer-arns "$ALB"
 TG=$(aws elbv2 describe-target-groups --names "$NAME" --query 'TargetGroups[0].TargetGroupArn' --output text 2>/dev/null)
-[[ -n "$TG" && "$TG" != None ]] && aws elbv2 delete-target-group --target-group-arn "$TG"
+# 리스너가 정리되기 전에는 ResourceInUse가 나므로 재시도한다.
+[[ -n "$TG" && "$TG" != None ]] && for i in $(seq 1 12); do aws elbv2 delete-target-group --target-group-arn "$TG" 2>/dev/null && break; sleep 10; done
 
 step "RDS 삭제 (스냅샷 없음)"
 aws rds delete-db-instance --db-instance-identifier "$NAME" --skip-final-snapshot --delete-automated-backups >/dev/null && \
